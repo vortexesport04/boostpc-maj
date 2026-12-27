@@ -1,5 +1,5 @@
 ﻿# --- mise a jour automatique (augmenter le numero a chaque nouvelle version) ---
-$version = 28
+$version = 30
 $depot = 'https://raw.githubusercontent.com/vortexesport04/boostpc-maj/main'
 if ($depot -notmatch '__') {
   $neuf = "$PSCommandPath.new"; $sig = "$PSCommandPath.sig"
